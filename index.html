@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<title>Nenoriu dirbti</title>
+<meta name="claude:search" content="Humoristinis puslapis lietuvių kalba apie nenorą dirbti: bėgantis mygtukas „Eiti dirbti“, laikmatis iki darbo pabaigos, pasiteisinimų generatorius, biuro kalbos vertėjas, savaitės motyvacija ir darbo dienos bingo. Rožinis, piešinys su miegančiu darbuotoju. Funny office sarcasm page, excuse generator.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&family=Unbounded:wght@700&display=swap">
+<style>
+:root{--pink:#ff9fc4;--wine:#3a0b2b;--sun:#ffe14d;--milk:#fff4f8}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color-scheme:light;background:var(--pink);color:var(--wine);font:17px/1.5 Rubik,system-ui,sans-serif;overflow-x:clip}
+section,footer{padding:clamp(36px,6vw,72px) max(16px,calc((100vw - 1120px)/2),5vw)}
+h1,h2,.big{font-family:Unbounded,Rubik,sans-serif;font-weight:700;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(24px,4.4vw,40px);margin-bottom:10px}
+p{margin:0;max-width:60ch}
+button{font:700 17px/1.2 Rubik,sans-serif;min-height:48px;padding:12px 22px;border:0;border-radius:999px;cursor:pointer;background:var(--wine);color:var(--milk)}
+button:focus-visible{outline:3px solid var(--wine);outline-offset:3px}
+.alt{background:var(--sun);color:var(--wine)}
+.dark{background:var(--wine);color:var(--milk)}.dark button:focus-visible{outline-color:var(--sun)}
+.milk{background:var(--milk)}.sun{background:var(--sun)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;align-items:center;padding-block:clamp(24px,4vw,56px)}
+.hero h1{font-size:clamp(36px,6.2vw,72px)}
+.hero p{margin-top:16px;font-size:19px}
+.pad{position:relative;height:150px;margin-top:22px}
+.pad button{position:absolute;left:0;top:0;transition:left .18s,top .18s}
+.hero svg{width:100%;height:auto;display:block;border-radius:28px}
+.breath{animation:b 4s ease-in-out infinite;transform-origin:250px 380px}
+@keyframes b{50%{transform:scaleY(1.035)}}
+.z{animation:z 4s ease-in-out infinite;font:700 34px Unbounded,sans-serif;fill:#3a0b2b}
+@keyframes z{0%{opacity:0;transform:translateY(18px)}40%{opacity:1}100%{opacity:0;transform:translateY(-22px)}}
+@media(max-width:640px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="hero">
+  <div>
+    <h1>Nenoriu dirbti</h1>
+    <p>Ir vakar nenorėjau. Bent jau esu nuoseklus žmogus, o darbdaviai tai vertina.</p>
+    <div class="pad" id="pad"><button id="run">Eiti dirbti</button></div>
+    <p id="runmsg" aria-live="polite" style="font-size:16px;margin-top:0">Pabandyk paspausti. Drąsiau.</p>
+  </div>
+  <svg viewBox="0 0 600 520" role="img" aria-label="Darbuotojas miega ant stalo, ant nešiojamojo kompiuterio miega katė">
+    <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd3ff"/><stop offset="1" stop-color="#ffe9b0"/></linearGradient></defs>
+    <rect width="600" height="520" fill="#ffc9de"/>
+    <rect x="48" y="44" width="210" height="190" rx="10" fill="#fff4f8"/><rect x="60" y="56" width="186" height="166" fill="url(#sky)"/>
+    <circle cx="196" cy="102" r="24" fill="#ffe14d"/><path d="M60 190q50-40 100-10t86-14v56H60z" fill="#ff7f9f"/>
+    <path d="M153 56v166M60 139h186" stroke="#fff4f8" stroke-width="8"/>
+    <circle cx="470" cy="112" r="56" fill="#3a0b2b"/><circle cx="470" cy="112" r="46" fill="#fff4f8"/>
+    <path d="M470 112l22-25M470 112l-24-2" stroke="#3a0b2b" stroke-width="7" stroke-linecap="round"/><circle cx="470" cy="112" r="6" fill="#e8315b"/>
+    <text x="470" y="196" text-anchor="middle" font-family="Rubik,sans-serif" font-size="17" font-weight="500" fill="#3a0b2b">vis dar tik 9:07</text>
+    <text class="z" x="318" y="240">z</text><text class="z" x="346" y="206" style="animation-delay:.7s;font-size:44px">Z</text>
+    <g class="breath">
+      <path d="M100 392q0-120 92-128h70q96 6 104 128z" fill="#7d4ee0"/><path d="M100 392q0-120 92-128h16q-62 30-62 128z" fill="#6337c2"/>
+      <circle cx="262" cy="316" r="60" fill="#ffc79b"/>
+      <path d="M200 322q-10-72 60-72 58 0 64 48-34-22-62-10-34 14-34 58-20 0-28-24z" fill="#4a1c12"/>
+      <path d="M268 322q9 8 18 0M298 320q8 7 15 0" stroke="#3a0b2b" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <ellipse cx="294" cy="350" rx="8" ry="6" fill="#a83244"/><circle cx="264" cy="340" r="9" fill="#ff9c8a"/>
+    </g>
+    <rect x="128" y="354" width="252" height="42" rx="21" fill="#7d4ee0"/><path d="M149 396h210q21 0 21-18-20 8-40 8H149z" fill="#6337c2"/><circle cx="366" cy="375" r="19" fill="#ffc79b"/>
+    <rect x="418" y="286" width="150" height="104" rx="9" fill="#3a0b2b"/><rect x="427" y="295" width="132" height="86" fill="#fff4f8"/>
+    <text x="493" y="326" text-anchor="middle" font-family="Rubik,sans-serif" font-size="14" font-weight="500" fill="#3a0b2b">Kraunu motyvaciją</text>
+    <rect x="441" y="340" width="104" height="13" rx="6" fill="#ffc9de"/><rect x="441" y="340" width="9" height="13" rx="4" fill="#e8315b"/>
+    <text x="493" y="372" text-anchor="middle" font-family="Rubik,sans-serif" font-size="14" fill="#3a0b2b">1 %</text>
+    <path d="M436 286q2-42 50-42 40 0 52 20 22-2 22 22z" fill="#f08a2c"/><circle cx="456" cy="262" r="24" fill="#ffa84a"/><path d="M436 252l2-24 16 13zM462 239l15-12 1 23z" fill="#ffa84a"/>
+    <path d="M443 264q5 5 10 0M459 264q5 5 10 0" stroke="#3a0b2b" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M556 280q24 8 18 44" stroke="#f08a2c" stroke-width="13" fill="none" stroke-linecap="round"/>
+    <rect y="390" width="600" height="28" fill="#e8315b"/><rect y="418" width="600" height="102" fill="#c21f49"/>
+    <path d="M44 340h50v40q0 10-10 10H54q-10 0-10-10z" fill="#ffe14d"/><path d="M44 350q-20 0-20 14t22 14" stroke="#ffe14d" stroke-width="8" fill="none"/><path d="M82 340h12v40q0 10-10 10h-8q6-4 6-12z" fill="#e6bd1f"/>
+    <g transform="rotate(-4 300 468)"><rect x="196" y="438" width="208" height="58" rx="4" fill="#ffe14d"/><text x="300" y="474" text-anchor="middle" font-family="Rubik,sans-serif" font-size="19" font-weight="700" fill="#3a0b2b">Netrukdyti. Mąstau.</text></g>
+  </svg>
+</section>
+
+<style>
+.time{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 32px;align-items:center}
+.time .big{font-size:clamp(38px,8vw,84px);color:var(--sun);font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:640px){.time{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="dark time">
+  <div><h2 id="th">Iki laisvės liko</h2><p id="tp">Skaičiuojama iki 17:00. Žiūrėjimas į laikmatį įskaitomas į darbo laiką.</p></div>
+  <div class="big" id="clock">--:--:--</div>
+</section>
+
+<style>
+.ex blockquote{margin:22px 0;font:700 clamp(21px,3.6vw,34px)/1.25 Rubik,sans-serif;min-height:5em;max-width:28em;text-wrap:pretty}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+</style>
+<section class="sun ex">
+  <h2>Pasiteisinimų generatorius</h2>
+  <p>Vadovui pakaks. Mamai – ne, ji viską žino.</p>
+  <blockquote id="exc" aria-live="polite">Šiandien negaliu dirbti, nes mano sofa atsisakė mane paleisti, ir aš gerbiu jos sprendimą.</blockquote>
+  <div class="row"><button id="gen">Dar vieną</button><button id="copy" style="background:var(--milk);color:var(--wine)">Kopijuoti</button></div>
+</section>
+
+<style>
+.tr{list-style:none;margin:26px 0 0;padding:0}
+.tr li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:4px 32px;padding:16px 0;border-top:2px solid var(--pink)}
+.tr b{font-size:20px;line-height:1.3}
+@media(max-width:560px){.tr li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="milk">
+  <h2>Biuro kalbos vertėjas</h2>
+  <p>Ką kolega sako ir ką jis iš tikrųjų turi galvoje.</p>
+  <ul class="tr" id="tr"></ul>
+</section>
+
+<style>
+.wk{display:grid;gap:12px;margin-top:26px}
+.wk div{display:grid;grid-template-columns:7.6em minmax(0,1fr);gap:4px 14px;align-items:center}
+.wk i{display:block;height:30px;border-radius:0 15px 15px 0;background:var(--wine)}
+.wk .now i{background:#e8315b}
+.wk span{grid-column:2;font-size:16px}
+.wk b{line-height:1.2}
+</style>
+<section>
+  <h2>Motyvacija pagal savaitės dieną</h2>
+  <p>Tyrimą atliko vienas žmogus, gulėdamas. Šiandiena pažymėta raudonai.</p>
+  <div class="wk" id="wk"></div>
+</section>
+
+<style>
+.jk{columns:2;column-gap:48px;margin:26px 0 0;padding:0;list-style:none}
+.jk li{break-inside:avoid;padding:0 0 22px;font-size:20px;line-height:1.4}
+.jk li:nth-child(3n+1){font-weight:700;color:var(--sun);font-size:24px;line-height:1.3}
+@media(max-width:640px){.jk{columns:1}}
+</style>
+<section class="dark">
+  <h2>Išmintis, kurios niekas neprašė</h2>
+  <ul class="jk" id="jk"></ul>
+</section>
+
+<style>
+.bg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:24px 0 18px;max-width:760px}
+.bg button{border-radius:14px;min-height:104px;padding:8px;font-weight:500;font-size:clamp(13px,2.3vw,18px);background:var(--pink);color:var(--wine)}
+.bg button[aria-pressed=true]{background:#c21f49;color:#fff;font-weight:700}
+</style>
+<section class="milk">
+  <h2>Darbo dienos bingo</h2>
+  <p>Spausk, kas šiandien jau nutiko. Trys iš eilės – gali eiti namo.*</p>
+  <div class="bg" id="bg"></div>
+  <p id="bm" aria-live="polite" style="font-weight:700;min-height:3em"></p>
+  <button id="br">Nauja diena, tas pats bingo</button>
+  <p style="font-size:14px;margin-top:18px">* Negali.</p>
+</section>
+
+<footer class="sun">
+  <p class="big" style="font-size:clamp(22px,4vw,36px);max-width:none">Perskaitei iki galo. Matai, kai nori, tai gali.</p>
+  <p style="margin-top:12px">Kuriant šį puslapį nenukentėjo nė vienas darbas. Prie jo tiesiog niekas neprisilietė.</p>
+</footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),pick=a=>a[Math.floor(Math.random()*a.length)];
+
+$('tr').innerHTML=[
+['„Pažiūrėsiu ir grįšiu su atsakymu“','Nepažiūrėsiu. Negrįšiu.'],
+['„Kaip jau rašiau ankstesniame laiške“','Ar tu apskritai moki skaityti?'],
+['„Greitas penkių minučių skambutis“','Atsisveikink su popiete.'],
+['„Mes čia kaip šeima“','Viršvalandžių neapmokame.'],
+['„Įdomi mintis!“','Daugiau niekada jos nesakyk.'],
+['„Dirbu iš namų“','Esu namuose. Dėl pirmo žodžio nesutariame.'],
+['„Man dingo ryšys“','Radau mygtuką „Išeiti iš susitikimo“.'],
+['„Tai puiki galimybė augti“','Daugiau darbo už tą patį atlyginimą.']
+].map(([a,b])=>`<li><b>${a}</b><span>${b}</span></li>`).join('');
+
+const day=new Date().getDay();
+$('wk').innerHTML=[
+[1,'Pirmadienis',3,'Kūnas atvyko. Siela dar pakeliui.'],
+[2,'Antradienis',9,'Tas pats pirmadienis, tik be užuojautos.'],
+[3,'Trečiadienis',18,'Jau pusė savaitės! Deja, tik pusė.'],
+[4,'Ketvirtadienis',31,'Beveik penktadienis. Beveik nesiskaito.'],
+[5,'Penktadienis',12,'„Pirmadienį pažiūrėsim.“'],
+[6,'Šeštadienis',100,'Kiek jėgų! Gaila, kad ne darbo diena.'],
+[0,'Sekmadienis',46,'Nuo 18 val. staigiai krenta iki nulio.']
+].map(([d,n,p,t])=>`<div class="${d===day?'now':''}"><b>${n}</b><i style="width:${p}%"></i><span>${p} %. ${t}</span></div>`).join('');
+
+$('jk').innerHTML=[
+'Darbas ne vilkas. Vilkas bent jau į susitikimus nekviečia.',
+'Aš netingiu. Aš veikiu energijos taupymo režimu.',
+'Svajoju apie darbą, kuriame mokėtų už tai, kad į jį neičiau.',
+'Kas anksti keliasi, tas visą dieną apie tai pasakoja kitiems.',
+'Sako, sunkus darbas dar nieko nepražudė. Bet kam rizikuoti?',
+'Mano darbo stilius: ilgai nieko, tada panika, tada „spėjau“.',
+'Pinigai laimės neatneša. Atlyginimas tai patvirtina kas mėnesį.',
+'Daugiadarbystė – tai gebėjimas vienu metu nedaryti kelių dalykų.',
+'Neatidėliok rytojui to, ką gali atidėti porytojui.',
+'Mano mėgstamiausia darbo dalis yra pietūs. Antra pagal mėgstamumą – kelias iki jų.',
+'Esu komandos žmogus: kai visi nedirba, prisidedu ir aš.',
+'Kava nepadeda dirbti. Ji padeda tyliau nekęsti.'
+].map(t=>`<li>${t}</li>`).join('');
+
+// Bėgantis mygtukas
+let n=0;
+const run=$('run'),pad=$('pad'),L=['Eiti dirbti','Tikrai?','Pagalvok','Ne ne ne','Dar gali persigalvoti','Kam tau to reikia?'],
+M=['Matai, net mygtukas nenori.','Jis bėga nuo darbo greičiau už tave.','Atkaklumas pagirtinas. Darbe tokio nematėme.','Tiek pastangų, o galėjai tiesiog prigulti.','Beveik! Kaip ir tavo metiniai tikslai.'];
+const flee=()=>{
+  if(n>=7)return;
+  n++;
+  if(n===7){run.textContent='Gerai, nedirbam';run.className='alt';run.style.left=run.style.top='0';$('runmsg').textContent='Mygtukas pasidavė. Sveikas sprendimas, sek jo pavyzdžiu.';return}
+  run.textContent=L[n%L.length];
+  const x=Math.max(0,pad.clientWidth-run.offsetWidth),y=pad.clientHeight-run.offsetHeight,o=run.offsetLeft;
+  run.style.left=(o>x/2?Math.random()*x*.3:x*(.7+Math.random()*.3))+'px';
+  run.style.top=Math.random()*y+'px';
+  $('runmsg').textContent=M[(n-1)%M.length];
+};
+run.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'&&n<6)flee()});
+run.addEventListener('click',()=>{if(n>=7){n=0;run.className='';run.textContent=L[0];$('runmsg').textContent='Vėl? Na, tavo reikalas.'}else flee()});
+
+// Laikmatis
+const tick=()=>{
+  const d=new Date(),w=d.getDay(),e=new Date(d);e.setHours(17,0,0,0);
+  const s=Math.ceil((e-d)/1000),off=w===0||w===6,h=d.getHours();
+  let H='Iki laisvės liko',P='Skaičiuojama iki 17:00. Žiūrėjimas į laikmatį įskaitomas į darbo laiką.',C;
+  if(off){H='Šiandien savaitgalis';P='Ką tu čia veiki? Uždaryk viską ir eik gulėti.';C='Laisvė'}
+  else if(s<=0){H='Darbo diena baigėsi';P='Jei vis dar dirbi, niekas to neįvertins. Rimtai.';C='Laisvė'}
+  else{
+    if(h<8)P='Diena dar neprasidėjo, o jau norisi, kad baigtųsi.';
+    C=[s/3600,s/60%60,s%60].map(x=>String(Math.floor(x)).padStart(2,'0')).join(':')}
+  $('th').textContent=H;$('tp').textContent=P;$('clock').textContent=C;
+};
+tick();setInterval(tick,1000);
+
+// Pasiteisinimai
+const A=['mano katė','kaimyno gaidys','mano kavos aparatas','Merkurijus','mano kairė kojinė','mano antklodė','mano horoskopas','močiutės fikusas','mano žadintuvas','vidinis balsas'],
+B=['uždraudė man keltis iš lovos','paskelbė streiką ir paprašė palaikymo','suvalgė visą mano motyvaciją','išleido mane neterminuotų atostogų','įtikino mane, kad šiandien sekmadienis','pareikalavo skubaus pokalbio prie arbatos','perkėlė visus mano planus į kitą gyvenimą'],
+C=[', o ginčytis būtų nemandagu.',', ir aš gerbiu šį sprendimą.','. Situacija rimta, stebiu ją gulėdamas.','. Grįšiu, kai viskas paaiškės, tai yra niekada.','. Dokumentų neturiu, bet turiu labai liūdną veidą.','. Prašau neskambinti, man ir taip sunku.'];
+$('gen').onclick=()=>{let t;do t=`Šiandien negaliu dirbti, nes ${pick(A)} ${pick(B)}${pick(C)}`;while(t===$('exc').textContent);$('exc').textContent=t;$('copy').textContent='Kopijuoti'};
+$('copy').onclick=async()=>{
+  try{await navigator.clipboard.writeText($('exc').textContent);$('copy').textContent='Nukopijuota. Sėkmės!'}
+  catch{$('copy').textContent='Nepavyko, ir mygtukas tingi'}
+};
+
+// Bingo
+const K='nenoriu-bingo',T=['„Ar mane girdit?“','Trečia kava iki 10 val.','Susitikimas, kuris galėjo būti laiškas','Atsidusau garsiai','Žiūrėjau į ekraną ir nieko nedariau','„Skubu“ reiškė vakar','Kompiuteris atsinaujina','Pietūs 11:30','Skaičiavau dienas iki atostogų'],
+W=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+let on=[];try{const v=JSON.parse(localStorage.getItem(K));if(Array.isArray(v))on=v}catch{}
+$('bg').innerHTML=T.map((t,i)=>`<button id="b${i}">${t}</button>`).join('');
+const show=()=>{
+  T.forEach((_,i)=>$('b'+i).setAttribute('aria-pressed',on.includes(i)));
+  $('bm').textContent=on.length===9?'Visi devyni! Tu nebe darbuotojas, tu legenda.':W.some(w=>w.every(i=>on.includes(i)))?'BINGO! Prizas – dar viena darbo diena.':on.length?`Pažymėta: ${on.length} iš 9. Diena klostosi kaip visada.`:'Kol kas nieko. Turbūt dar neatsikėlei.';
+  try{localStorage.setItem(K,JSON.stringify(on))}catch{}
+};
+$('bg').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.id.slice(1);on=on.includes(i)?on.filter(x=>x!==i):[...on,i];show()};
+$('br').onclick=()=>{on=[];show()};
+show();
+}
+</script>
+</body>
+</html>
